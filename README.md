@@ -7,3 +7,5 @@ Asset Access Probe is the Windows companion for Studio Asset Library Pro, a plug
 **Version 1.9.0.** Studio Asset Library Pro is not yet available for purchase in the Creator Store.
 
 **[Download ZIP for Windows x64](https://github.com/NimbleMeGames/studio-asset-library-pro/releases/download/v1.9.0/AssetAccessProbe-1.9.0-windows-x64.zip)** · [Release notes on GitHub (English)](https://github.com/NimbleMeGames/studio-asset-library-pro/releases/tag/v1.9.0)
+
+[Studio Asset Library on the NimbleMe website](https://nimbleme.dev/en/plugins/studio-asset-library/)

@@ -15,3 +15,5 @@ Asset Access Probe adalah aplikasi pendamping untuk Windows bagi Studio Asset Li
 Gunakan akun Roblox yang sama di aplikasi pendamping dan di Studio. Untuk masuk ke akun, Anda memerlukan Microsoft Edge WebView2 Runtime.
 
 [Catatan rilis di GitHub (bahasa Inggris)](https://github.com/NimbleMeGames/studio-asset-library-pro/releases/tag/v1.9.0) · [Pilih bahasa lain](https://github.com/NimbleMeGames/studio-asset-library-pro#readme)
+
+[Studio Asset Library di situs NimbleMe](https://nimbleme.dev/id/plugins/studio-asset-library/)

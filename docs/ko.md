@@ -15,3 +15,5 @@ Asset Access Probe는 Roblox Studio 플러그인인 Studio Asset Library Pro의 
 보조 앱과 Studio에서 같은 Roblox 계정을 사용하세요. 로그인하려면 Microsoft Edge WebView2 Runtime이 필요합니다.
 
 [GitHub 릴리스 노트 (영어)](https://github.com/NimbleMeGames/studio-asset-library-pro/releases/tag/v1.9.0) · [다른 언어 선택](https://github.com/NimbleMeGames/studio-asset-library-pro#readme)
+
+[NimbleMe 웹사이트의 Studio Asset Library](https://nimbleme.dev/ko/plugins/studio-asset-library/)

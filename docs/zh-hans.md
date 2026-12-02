@@ -15,3 +15,5 @@ Asset Access Probe 是 Studio Asset Library Pro 的 Windows 配套应用。Studi
 在配套应用和 Studio 中使用同一个 Roblox 账户。登录需要 Microsoft Edge WebView2 Runtime。
 
 [GitHub 发布说明（英语）](https://github.com/NimbleMeGames/studio-asset-library-pro/releases/tag/v1.9.0) · [选择其他语言](https://github.com/NimbleMeGames/studio-asset-library-pro#readme)
+
+[NimbleMe 网站上的 Studio Asset Library](https://nimbleme.dev/zh-hans/plugins/studio-asset-library/)
