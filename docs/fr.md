@@ -2,9 +2,9 @@
 
 Asset Access Probe est l’application compagnon pour Windows de Studio Asset Library Pro, une extension pour Roblox Studio.
 
-**Version de test 1.9.0.** Utilisez cette version pour vérifier le démarrage de l’application et la connexion à Studio. Les fonctions Pro y sont désactivées.
+**Version 1.9.0.** Les fonctions Pro sont actuellement indisponibles.
 
-**[Télécharger le ZIP pour Windows x64](https://github.com/NimbleMeGames/studio-asset-library-pro/releases/download/v1.9.0/AssetAccessProbe-1.9.0-windows-x64-preview.zip)**
+**[Télécharger le ZIP pour Windows x64](https://github.com/NimbleMeGames/studio-asset-library-pro/releases/download/v1.9.0/AssetAccessProbe-1.9.0-windows-x64.zip)**
 
 ## Premiers pas
 
