@@ -1,0 +1,17 @@
+# Asset Access Probe
+
+Asset Access Probe 是 Studio Asset Library Pro 的 Windows 配套應用程式。Studio Asset Library Pro 是 Roblox Studio 外掛程式。
+
+**測試版 1.9.0**。此版本用於測試應用程式能否啟動並連線至 Studio。此版本的 Pro 功能暫不開放。
+
+**[下載 Windows x64 版 ZIP 檔案](https://github.com/NimbleMeGames/studio-asset-library-pro/releases/download/v1.9.0/AssetAccessProbe-1.9.0-windows-x64-preview.zip)**
+
+## 開始使用
+
+1. 解壓縮 ZIP 檔案。
+2. 執行 `AssetAccessProbe.exe`。
+3. 在 Studio Asset Library Pro 中連線至配套應用程式。
+
+在配套應用程式和 Studio 中使用同一個 Roblox 帳號。登入需要 Microsoft Edge WebView2 Runtime。
+
+[GitHub 發行說明（英文）](https://github.com/NimbleMeGames/studio-asset-library-pro/releases/tag/v1.9.0) · [選擇其他語言](https://github.com/NimbleMeGames/studio-asset-library-pro#readme)
