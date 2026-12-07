@@ -2,7 +2,7 @@
 
 Asset Access Probe adalah aplikasi pendamping untuk Windows bagi Studio Asset Library Pro, sebuah plugin untuk Roblox Studio.
 
-**Versi 1.9.0.** Studio Asset Library Pro belum tersedia untuk dibeli di Creator Store.
+**Versi 1.9.0.** Studio Asset Library Pro dapat dibeli di [Roblox Creator Store](https://create.roblox.com/store/asset/131018311828342/Studio-Asset-Library-Pro).
 
 **[Unduh ZIP untuk Windows x64](https://github.com/NimbleMeGames/studio-asset-library-pro/releases/download/v1.9.0/AssetAccessProbe-1.9.0-windows-x64.zip)**
 

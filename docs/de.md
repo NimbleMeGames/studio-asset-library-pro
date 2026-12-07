@@ -2,7 +2,7 @@
 
 Asset Access Probe ist die Windows-Begleit-App für Studio Asset Library Pro, ein Plug-in für Roblox Studio.
 
-**Version 1.9.0.** Studio Asset Library Pro ist im Creator Store noch nicht erhältlich.
+**Version 1.9.0.** Studio Asset Library Pro ist im [Roblox Creator Store](https://create.roblox.com/store/asset/131018311828342/Studio-Asset-Library-Pro) erhältlich.
 
 **[ZIP für Windows x64 herunterladen](https://github.com/NimbleMeGames/studio-asset-library-pro/releases/download/v1.9.0/AssetAccessProbe-1.9.0-windows-x64.zip)**
 
