@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "plugin": {
+    "assetId": "131018311828342",
+    "version": "1.10.0",
+    "minimumCompanionVersion": "1.10.0",
+    "notes": {
+      "en": "Catalog refresh reports and saved usage history have been expanded. A Roblox feedback link is available in Settings.",
+      "ru": "Расширены отчёты обновления каталога и история использований. В настройках доступна ссылка на обратную связь Roblox."
+    },
+    "notesUrl": "https://github.com/NimbleMeGames/studio-asset-library-pro/releases/tag/v1.10.0"
+  },
+  "companion": {
+    "version": "1.10.0",
+    "minimumPluginVersion": "1.10.0",
+    "notes": {
+      "en": "The companion can check for published releases and show a ZIP download link. Updates are installed manually.",
+      "ru": "Компаньон проверяет опубликованные выпуски и показывает ссылку на ZIP. Обновления устанавливаются вручную."
+    },
+    "notesUrl": "https://github.com/NimbleMeGames/studio-asset-library-pro/releases/tag/v1.10.0",
+    "downloadUrl": "https://github.com/NimbleMeGames/studio-asset-library-pro/releases/download/v1.10.0/AssetAccessProbe-1.10.0-windows-x64.zip"
+  }
+}
